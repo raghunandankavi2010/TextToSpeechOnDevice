@@ -19,3 +19,4 @@ local.properties
 /voice_kan/build/
 /voice_mar/build/
 /voice_tel/build/
+/.idea/appInsightsSettings.xml
