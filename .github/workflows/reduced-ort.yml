@@ -1,0 +1,49 @@
+name: Build reduced ONNX Runtime AAR
+
+# Builds the size-optimized ONNX Runtime Android library (arm64 + XNNPACK, only the
+# ops the MMS-TTS voices use) inside the self-contained Docker recipe in
+# tools/reduced-ort/, and publishes the AAR as a build artifact.
+#
+# Runs on demand, or automatically when the build recipe / op config changes.
+# The result is cached by a hash of the recipe files, so unchanged inputs skip the
+# 30-60 min compile and reuse the previous AAR.
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/reduced-ort/**'
+      - '.github/workflows/reduced-ort.yml'
+
+jobs:
+  build-aar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Restore cached AAR (keyed on recipe hash)
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: app/libs/onnxruntime-reduced.aar
+          key: >-
+            ort-reduced-${{ hashFiles(
+              'tools/reduced-ort/reduced_ops.config',
+              'tools/reduced-ort/Dockerfile',
+              'tools/reduced-ort/build_settings.json',
+              'tools/reduced-ort/build-reduced-ort.sh'
+            ) }}
+
+      - name: Build reduced ORT AAR
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: bash tools/reduced-ort/build-reduced-ort.sh
+
+      - name: Upload AAR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: onnxruntime-reduced-aar
+          path: app/libs/onnxruntime-reduced.aar
+          if-no-files-found: error
+          retention-days: 90
