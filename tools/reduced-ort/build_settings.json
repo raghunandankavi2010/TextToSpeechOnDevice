@@ -1,0 +1,19 @@
+{
+  "_comment": "Reduced ONNX Runtime Android AAR for the MMS-TTS int8 voices. arm64 only (matches the app's abiFilters), extended minimal build (required because the .ort models carry runtime optimizations), op+type reduction from reduced_ops.config, XNNPACK EP (the app's execution provider).",
+  "build_abis": ["arm64-v8a"],
+  "android_min_sdk_version": 24,
+  "android_target_sdk_version": 34,
+  "build_params": [
+    "--parallel",
+    "--cmake_generator=Ninja",
+    "--build_java",
+    "--android",
+    "--use_xnnpack",
+    "--minimal_build=extended",
+    "--disable_ml_ops",
+    "--disable_rtti",
+    "--include_ops_by_config=/work/reduced_ops.config",
+    "--enable_reduced_operator_type_support",
+    "--skip_tests"
+  ]
+}

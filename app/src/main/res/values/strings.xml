@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">TextToSpeechOnDevice</string>
+
+    <!-- Text to Speech -->
+    <string name="tts_title">Text to Speech</string>
+    <string name="tts_subtitle">Tap Speak to hear each sentence in its language.</string>
+    <string name="cd_speak">Speak</string>
+    <string name="action_speak">Speak</string>
+    <string name="action_stop">Stop</string>
+
+    <!-- Sample sentences (native scripts) -->
+    <string name="tts_hindi_1">नमस्ते! आज आपका दिन कैसा रहा?</string>
+    <string name="tts_hindi_2">मुझे भारतीय संगीत बहुत पसंद है।</string>
+    <string name="tts_kannada_1">ನಮಸ್ಕಾರ! ನಿಮ್ಮ ದಿನ ಹೇಗಿತ್ತು?</string>
+    <string name="tts_kannada_2">ನನಗೆ ಭಾರತೀಯ ಸಂಗೀತ ತುಂಬಾ ಇಷ್ಟ.</string>
+    <string name="tts_telugu_1">నమస్కారం! మీ రోజు ఎలా గడిచింది?</string>
+    <string name="tts_telugu_2">నాకు భారతీయ సంగీతం చాలా ఇష్టం.</string>
+    <string name="tts_marathi_1">नमस्कार! तुमचा दिवस कसा गेला?</string>
+    <string name="tts_marathi_2">मला भारतीय संगीत खूप आवडते.</string>
+    <string name="tts_gujarati_1">નમસ્તે! તમારો દિવસ કેવો રહ્યો?</string>
+    <string name="tts_gujarati_2">મને ભારતીય સંગીત ખૂબ ગમે છે.</string>
+
+    <!-- Paragraph samples (multi-sentence) for measuring synthesis speed on longer text -->
+    <string name="tts_hindi_para">नमस्ते! आज मौसम बहुत सुहावना है। मैंने सोचा कि हम शाम को बगीचे में टहलने चलें। वहाँ कुछ देर बैठकर चाय पिएँगे और पुरानी बातें करेंगे। मुझे यकीन है कि आपको यह जगह बहुत पसंद आएगी।</string>
+    <string name="tts_kannada_para">ನಮಸ್ಕಾರ! ಇಂದು ವಾತಾವರಣ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ. ಸಂಜೆ ನಾವು ಉದ್ಯಾನವನಕ್ಕೆ ನಡೆದುಕೊಂಡು ಹೋಗೋಣ ಎಂದು ಯೋಚಿಸಿದೆ. ಅಲ್ಲಿ ಸ್ವಲ್ಪ ಹೊತ್ತು ಕುಳಿತು ಚಹಾ ಕುಡಿಯೋಣ ಮತ್ತು ಹಳೆಯ ವಿಷಯಗಳ ಬಗ್ಗೆ ಮಾತನಾಡೋಣ. ಈ ಸ್ಥಳ ನಿಮಗೆ ತುಂಬಾ ಇಷ್ಟವಾಗುತ್ತದೆ ಎಂದು ನನಗೆ ಖಚಿತವಾಗಿದೆ.</string>
+    <string name="tts_telugu_para">నమస్కారం! ఈరోజు వాతావరణం చాలా ఆహ్లాదకరంగా ఉంది. సాయంత్రం మనం ఉద్యానవనానికి నడుచుకుంటూ వెళదాం అని అనుకున్నాను. అక్కడ కొంతసేపు కూర్చుని టీ తాగుదాం, పాత సంగతులు మాట్లాడుకుందాం. ఈ ప్రదేశం మీకు చాలా నచ్చుతుందని నాకు నమ్మకం ఉంది.</string>
+    <string name="tts_marathi_para">नमस्कार! आज हवामान खूप छान आहे. संध्याकाळी आपण बागेत फिरायला जाऊया असे मला वाटते. तिथे थोडा वेळ बसून चहा पिऊ आणि जुन्या आठवणींबद्दल बोलू. मला खात्री आहे की तुम्हाला ही जागा खूप आवडेल.</string>
+    <string name="tts_gujarati_para">નમસ્તે! આજે હવામાન ખૂબ સરસ છે. સાંજે આપણે બગીચામાં ફરવા જઈએ એવું મેં વિચાર્યું. ત્યાં થોડી વાર બેસીને ચા પીશું અને જૂની વાતો કરીશું. મને ખાતરી છે કે તમને આ જગ્યા ખૂબ ગમશે.</string>
+</resources>
